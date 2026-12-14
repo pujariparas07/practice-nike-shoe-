@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Nike Shoes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact</h1>
+      <p class="muted">Questions about fit, shipping, or an order? Send a message.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="container two-col">
+      <form class="form-card form-grid" id="contact-form">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <textarea name="message" rows="6" placeholder="How can we help?" required></textarea>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <div>
+        <h2>Store support</h2>
+        <p class="muted" style="margin:12px 0">Hours: Mon–Sat, 9:00–18:00</p>
+        <p>support@nikeshoes.demo</p>
+        <p>+1 (555) 010-2145</p>
+      </div>
+    </div>
+  </section>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    mountChrome("contact.html");
+    document.getElementById("contact-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      showToast("Message sent (demo)");
+      event.target.reset();
+    });
+  </script>
+</body>
+</html>

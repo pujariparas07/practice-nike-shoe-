@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Nike Shoes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Checkout</h1>
+      <p class="muted">Demo checkout only — no payment is processed.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="container two-col">
+      <form class="form-card form-grid" id="checkout-form">
+        <h2>Shipping</h2>
+        <input name="name" placeholder="Full name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="address" placeholder="Address" required>
+        <input name="city" placeholder="City" required>
+        <input name="zip" placeholder="Postal code" required>
+        <h2>Payment (demo)</h2>
+        <input name="card" placeholder="Card number" required>
+        <button class="btn" type="submit">Place order</button>
+      </form>
+      <aside class="summary" id="checkout-summary"></aside>
+    </div>
+  </section>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

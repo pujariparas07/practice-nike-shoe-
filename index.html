@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Shoes | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1800&q=80" alt="Runner in Nike shoes">
+    <div class="hero-copy">
+      <p class="muted" style="color:#ddd">New season</p>
+      <h1>Just Do It.</h1>
+      <p>Shop running, basketball, and lifestyle Nike shoes across dedicated pages — not a single-page app.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-light" href="shop.html">Shop all shoes</a>
+        <a class="btn btn-accent" href="shop.html?category=running">Shop running</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Shop by sport</h2>
+          <p class="muted">Jump to a filtered shop page.</p>
+        </div>
+      </div>
+      <div class="grid categories">
+        <a class="category-card" href="shop.html?category=running">
+          <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=900&q=80" alt="Running">
+          <span>Running</span>
+        </a>
+        <a class="category-card" href="shop.html?category=basketball">
+          <img src="https://images.unsplash.com/photo-1515523110800-9415d13b84a8?auto=format&fit=crop&w=900&q=80" alt="Basketball">
+          <span>Basketball</span>
+        </a>
+        <a class="category-card" href="shop.html?category=lifestyle">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Lifestyle">
+          <span>Lifestyle</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured</h2>
+        <a href="shop.html">See all</a>
+      </div>
+      <div class="grid product-grid" id="featured"></div>
+    </div>
+  </section>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    mountChrome("index.html");
+    document.getElementById("featured").innerHTML = PRODUCTS.slice(0, 4).map(productCard).join("");
+  </script>
+</body>
+</html>
